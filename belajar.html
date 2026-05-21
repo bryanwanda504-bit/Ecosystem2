@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruang Belajar - Clash Of Ecosystem</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .lms-wrapper { display: flex; min-height: 100vh; }
+        .sidebar { width: 250px; background: var(--white); border-right: 1px solid #ddd; padding: 20px; }
+        .content-area { flex: 1; padding: 40px; background: var(--bg-main); }
+        .sidebar h3 { color: var(--primary-color); margin-bottom: 20px; }
+        .sidebar ul { list-style: none; }
+        .sidebar ul li { margin-bottom: 10px; }
+        .sidebar ul li a { text-decoration: none; color: var(--text-main); font-size: 0.9rem; }
+        .sidebar ul li a:hover { color: var(--primary-color); }
+        @media (max-width: 768px) {
+            .lms-wrapper { flex-direction: column; }
+            .sidebar { width: 100%; border-right: none; border-bottom: 1px solid #ddd; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lms-wrapper">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3>Daftar Materi</h3>
+            <ul>
+                <li><strong>Bab 1: Pengenalan Ekosistem</strong>
+                    <ul>
+                        <li><a href="#">1.1 Komponen Biotik</a></li>
+                        <li><a href="#">1.2 Komponen Abiotik</a></li>
+                    </ul>
+                </li>
+                <li><strong>Bab 2: Rantai Makanan</strong>
+                    <ul>
+                        <li><a href="#">2.1 Produsen & Konsumen</a></li>
+                        <li><a href="#">2.2 Pengurai</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <br>
+            <a href="index.html" style="color: red; text-decoration: none; font-size: 0.8rem;">&larr; Kembali ke Landing Page</a>
+        </aside>
+
+        <!-- KONTEN UTAMA -->
+        <main class="content-area">
+            <h1>[JUDUL_PEMBELAJARAN]</h1>
+            <p>[DESKRIPSI_PEMBELAJARAN]</p>
+            
+            <hr style="margin: 20px 0;">
+
+            <div class="materi-box card">
+                <h2>Ringkasan Bab 1</h2>
+                <p>[RINGKASAN_BAB_1]</p>
+                <img src="https://i.ibb.co.com/v4pJFg4L/NAVIGASI-MATERI.png" alt="NAVIGASI MATERI" class="responsive-img shadow" style="margin: 20px 0;">
+                
+                <div class="video-placeholder" style="background: #000; color: #fff; padding: 50px; text-align: center; border-radius: 8px;">
+                    [AREA EMBED VIDEO / GAME DISINI]
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
